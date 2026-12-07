@@ -4,7 +4,7 @@
 // пересылает прогресс и возвращает результат.
 
 const DEFAULT_URL = 'ws://127.0.0.1:8765';
-const EXT_VERSION = '1.2.0';
+const EXT_VERSION = '1.2.2';
 
 let ws = null;
 let wsUrl = DEFAULT_URL;

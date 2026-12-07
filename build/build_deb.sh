@@ -4,7 +4,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(dirname "$HERE")"
 BIN="$ROOT/bin"
-VER="1.2.0"
+VER="1.2.2"
 STAGE="$(mktemp -d)"
 trap 'rm -rf "$STAGE"' EXIT
 

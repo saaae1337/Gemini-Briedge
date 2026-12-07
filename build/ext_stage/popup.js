@@ -231,7 +231,7 @@ $('sysprompt').addEventListener('click', () => {
     chrome.runtime.sendMessage({ type: 'SEND_SYSTEM_PROMPT', site }, (r) => {
       if (chrome.runtime.lastError) { showTest('Не удалось: ' + chrome.runtime.lastError.message, 'err'); return; }
       if (!r || !r.ok) { showTest('Не отправлено: ' + ((r && r.error) || 'нет связи с клиентом webai-agent'), 'err'); return; }
-      showTest('Системный промт отправлен. Ждите ответа «готов» (DeepSeek/ChatGPT) / «OK» (Google), затем пишите задачи.', 'ok');
+      showTest('Системный промт отправлен (с режимом Thinking!). Ждите ответа «готов» (DeepSeek/ChatGPT) / «OK» (Google) — подтверждение придёт с блоками <chat_thinking>, так задумано. Затем пишите задачи.', 'ok');
     });
   });
 });
@@ -290,7 +290,7 @@ chrome.runtime.onMessage.addListener((msg) => {
   }
 });
 
-$('ver').textContent = '1.2.0';
+$('ver').textContent = '1.2.2';
 // Универсальная проверка «это страница расширений браузера».
 // Работает в любом Chromium-браузере: chrome://extensions, edge://extensions,
 // brave://extensions, vivaldi://extensions, opera://extensions, browser://extensions

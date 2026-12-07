@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "WebAI Agent Bridge",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "description": "Мост между локальным консольным агентом (webai-agent) и веб-интерфейсами ИИ: chat.deepseek.com, Google AI Mode, ChatGPT, Claude, Gemini и любыми другими. Пишет промт в поле ввода, ждёт ответ, возвращает его агенту.",
   "minimum_chrome_version": "116",
   "permissions": ["tabs", "scripting", "storage", "alarms"],
