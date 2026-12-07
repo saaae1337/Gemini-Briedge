@@ -1,0 +1,10 @@
+{
+  "name": "webai-agent",
+  "version": "1.2.2",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/client/main.ts",
+    "build:win": "bun build --compile --target=bun-windows-x64 src/client/main.ts --outfile ../bin/webai-agent.exe",
+    "build:linux": "bun build --compile --target=bun-linux-x64 src/client/main.ts --outfile ../bin/webai-agent"
+  }
+}
